@@ -253,7 +253,7 @@ let grid='';for(let v=5000;v<=max;v+=5000)grid+=`<line x1="${m.l}" x2="${W-m.r}"
 const lab=g.filter((r,i)=>i===0||i===g.length-1||(W>=520&&i%4===0)).map(([d])=>`<text x="${X(d)}" y="${H-8}" text-anchor="middle">${dShort(d)}</text>`).join('');
 s.innerHTML=grid+`<path class="mass" d="${p} L${X(last[0])} ${Y(0)} Z" fill="var(--wine)"/><path d="${p}" fill="none" stroke="var(--oya)" stroke-width="2.5"/><circle cx="${X(last[0])}" cy="${Y(last[1])}" r="5" fill="var(--oya)"/>`+lab+`<text x="${X(last[0])-8}" y="${Y(last[1])-12}" text-anchor="end" style="font-weight:700;fill:var(--ink)">${tr(last[1])}</text>`;};
 const render=d=>{D=d;const ig=d.instagram,a=d.audience,age=Object.fromEntries(a.age);
-const n=days(d.account_start,ig.followers_date);
+const n=days(d.account_start,d.updated);
 $('fFollow').textContent=human(ig.followers);$('fFollowL').textContent=`Instagram takipçisi, hesap açılalı ${n} gün`;
 $('fViews').textContent=human(ig.views_30d);$('fViewsL').textContent=`Instagram görüntüleme, ${per(30,ig.date||ig.followers_date)}`;$('fMed').textContent=human(ig.median_reel_views);$('fShare').textContent=tr(ig.shares_per_1000,1);$('heroDate').textContent=`Instagram verileri: ${dt(ig.date||ig.followers_date)} · her gün güncellenir`;
 $('gTitle').textContent=`İlk ${n} günde sıfırdan ${human(ig.followers)} takipçiye`;
