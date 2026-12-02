@@ -1,15 +1,15 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-02",
   "source": "Metricool (her gün) ve platform panoları (haftalık, elle)",
   "account_start": "2026-11-05",
   "instagram": {
-    "followers": 20393,
-    "followers_date": "2026-11-27",
-    "views_30d": 9527644,
-    "shares_30d": 118630,
-    "reels_30d": 25,
-    "median_reel_views": 126613,
-    "shares_per_1000": 12.2,
+    "followers": 21608,
+    "followers_date": "2026-11-30",
+    "views_30d": 10460246,
+    "shares_30d": 135225,
+    "reels_30d": 28,
+    "median_reel_views": 123207,
+    "shares_per_1000": 12.9,
     "growth": [
       [
         "2026-11-05",
@@ -86,21 +86,33 @@
       [
         "2026-11-27",
         20393
+      ],
+      [
+        "2026-11-28",
+        20785
+      ],
+      [
+        "2026-11-29",
+        21160
+      ],
+      [
+        "2026-11-30",
+        21608
       ]
     ],
-    "date": "2026-11-28"
+    "date": "2026-12-02"
   },
   "audience": {
-    "female_pct": 76.9,
-    "turkey_pct": 93.4,
+    "female_pct": 76.3,
+    "turkey_pct": 93.3,
     "age": [
       [
         "55–64",
-        34.7
+        34.8
       ],
       [
         "65+",
-        32.2
+        32.4
       ],
       [
         "45–54",
@@ -112,7 +124,7 @@
       ],
       [
         "25–34",
-        6.7
+        6.8
       ],
       [
         "18–24",
@@ -150,36 +162,36 @@
         2.0
       ]
     ],
-    "date": "2026-11-28"
+    "date": "2026-12-02"
   },
   "platforms": [
     {
       "name": "Instagram",
       "handle": "@hatce.teyze.ai",
-      "followers": 20393,
-      "views": 9527644,
+      "followers": 21608,
+      "views": 10460246,
       "period": "30 gün",
-      "date": "2026-11-28",
+      "date": "2026-12-02",
       "auto": true,
       "window": 30
     },
     {
       "name": "Facebook",
       "handle": "Hatçe Teyze",
-      "followers": 3481,
-      "views": 1211102,
+      "followers": 3548,
+      "views": 1388384,
       "period": "28 gün",
-      "date": "2026-11-28",
+      "date": "2026-12-01",
       "auto": false,
       "window": 28
     },
     {
       "name": "YouTube",
       "handle": "@hatce.teyze.ai.01",
-      "followers": 1771,
-      "views": 1300000,
+      "followers": 1948,
+      "views": 1500000,
       "period": "28 gün",
-      "date": "2026-11-28",
+      "date": "2026-12-02",
       "auto": false,
       "window": 28
     },
@@ -197,23 +209,23 @@
   "top_videos": [
     {
       "title": "Ananızı arayın, o sizi bekliyo",
-      "views": 2359388,
-      "shares": 39611
+      "views": 2384428,
+      "shares": 39979
     },
     {
       "title": "Babaanne sesini heç çıkarmaz",
-      "views": 1206823,
-      "shares": 6501
+      "views": 1257839,
+      "shares": 6828
     },
     {
       "title": "Anneanneye niye iki kere ana derler?",
-      "views": 1149599,
-      "shares": 28778
+      "views": 1195304,
+      "shares": 30142
     },
     {
       "title": "Gavgayı yastığa taşıma",
-      "views": 832558,
-      "shares": 5403
+      "views": 841322,
+      "shares": 5461
     }
   ]
 }
