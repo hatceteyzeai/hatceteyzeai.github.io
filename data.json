@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-09",
   "source": "Metricool (her gün) ve platform panoları (haftalık, elle)",
   "account_start": "2026-11-05",
   "instagram": {
-    "followers": 21608,
-    "followers_date": "2026-11-30",
-    "views_30d": 10460246,
-    "shares_30d": 135225,
-    "reels_30d": 28,
-    "median_reel_views": 123207,
-    "shares_per_1000": 12.9,
+    "followers": 24794,
+    "followers_date": "2026-12-07",
+    "views_30d": 9954547,
+    "shares_30d": 116336,
+    "reels_30d": 32,
+    "median_reel_views": 129841,
+    "shares_per_1000": 13.1,
     "growth": [
       [
         "2026-11-05",
@@ -98,9 +98,37 @@
       [
         "2026-11-30",
         21608
+      ],
+      [
+        "2026-12-01",
+        21962
+      ],
+      [
+        "2026-12-02",
+        22369
+      ],
+      [
+        "2026-12-03",
+        22768
+      ],
+      [
+        "2026-12-04",
+        23207
+      ],
+      [
+        "2026-12-05",
+        23934
+      ],
+      [
+        "2026-12-06",
+        24407
+      ],
+      [
+        "2026-12-07",
+        24794
       ]
     ],
-    "date": "2026-12-02"
+    "date": "2026-12-09"
   },
   "audience": {
     "female_pct": 76.3,
@@ -168,10 +196,10 @@
     {
       "name": "Instagram",
       "handle": "@hatce.teyze.ai",
-      "followers": 21608,
-      "views": 10460246,
+      "followers": 24794,
+      "views": 9954547,
       "period": "30 gün",
-      "date": "2026-12-02",
+      "date": "2026-12-09",
       "auto": true,
       "window": 30
     },
@@ -188,20 +216,20 @@
     {
       "name": "YouTube",
       "handle": "@hatce.teyze.ai.01",
-      "followers": 1948,
-      "views": 1500000,
+      "followers": 2120,
+      "views": 1329852,
       "period": "28 gün",
-      "date": "2026-12-02",
+      "date": "2026-12-08",
       "auto": false,
       "window": 28
     },
     {
       "name": "TikTok",
       "handle": "@hatceteyze.ai",
-      "followers": 729,
+      "followers": 866,
       "views": 1600000,
       "period": "28 gün",
-      "date": "2026-11-30",
+      "date": "2026-12-05",
       "auto": false,
       "window": 28
     }
