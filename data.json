@@ -206,10 +206,10 @@
     {
       "name": "Facebook",
       "handle": "Hatçe Teyze",
-      "followers": 3548,
-      "views": 1388384,
+      "followers": 6600,
+      "views": 2200000,
       "period": "28 gün",
-      "date": "2026-12-01",
+      "date": "2026-12-09",
       "auto": false,
       "window": 28
     },
@@ -227,9 +227,9 @@
       "name": "TikTok",
       "handle": "@hatceteyze.ai",
       "followers": 866,
-      "views": 1600000,
+      "views": 2000000,
       "period": "28 gün",
-      "date": "2026-12-05",
+      "date": "2026-12-09",
       "auto": false,
       "window": 28
     }
