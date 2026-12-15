@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-09",
-  "source": "Metricool (her gün) ve platform panoları (haftalık, elle)",
+  "updated": "2026-12-15",
+  "source": "Metricool ve platform panoları",
   "account_start": "2026-11-05",
   "instagram": {
-    "followers": 24794,
-    "followers_date": "2026-12-07",
-    "views_30d": 9954547,
-    "shares_30d": 116336,
-    "reels_30d": 32,
-    "median_reel_views": 129841,
-    "shares_per_1000": 13.1,
+    "followers": 30811,
+    "followers_date": "2026-12-13",
+    "views_30d": 11778542,
+    "shares_30d": 138682,
+    "reels_30d": 30,
+    "median_reel_views": 180777,
+    "shares_per_1000": 12.8,
     "growth": [
       [
         "2026-11-05",
@@ -126,56 +126,80 @@
       [
         "2026-12-07",
         24794
+      ],
+      [
+        "2026-12-08",
+        25086
+      ],
+      [
+        "2026-12-09",
+        25804
+      ],
+      [
+        "2026-12-10",
+        27677
+      ],
+      [
+        "2026-12-11",
+        29393
+      ],
+      [
+        "2026-12-12",
+        30199
+      ],
+      [
+        "2026-12-13",
+        30811
       ]
     ],
-    "date": "2026-12-09"
+    "date": "2026-12-14"
   },
   "audience": {
-    "female_pct": 76.3,
-    "turkey_pct": 93.3,
+    "female_pct": 76.6,
+    "turkey_pct": 92.7,
     "age": [
       [
         "55–64",
-        34.8
+        33.1
       ],
       [
         "65+",
-        32.4
+        30.5
       ],
       [
         "45–54",
-        17.4
+        17.8
       ],
       [
         "35–44",
-        6.8
+        8.4
       ],
       [
         "25–34",
-        6.8
+        7.9
       ],
       [
         "18–24",
-        1.7
+        1.9
       ]
     ],
-    "cities_date": "2026-11-27",
+    "cities_date": "2026-12-15",
     "cities": [
       [
         "İstanbul",
-        11.8
+        12.7
       ],
       [
         "Ankara",
-        5.3
+        5.6
       ],
       [
         "İzmir",
-        5.3
+        5.1
       ],
       [
         "Bursa",
-        3.4
+        3.3
       ],
       [
         "Konya",
@@ -183,53 +207,53 @@
       ],
       [
         "Adana",
-        2.0
+        2.2
       ],
       [
         "Antalya",
         2.0
       ]
     ],
-    "date": "2026-12-02"
+    "date": "2026-12-15"
   },
   "platforms": [
     {
       "name": "Instagram",
       "handle": "@hatce.teyze.ai",
-      "followers": 24794,
-      "views": 9954547,
+      "followers": 30811,
+      "views": 11778542,
       "period": "30 gün",
-      "date": "2026-12-09",
+      "date": "2026-12-14",
       "auto": true,
       "window": 30
     },
     {
       "name": "Facebook",
       "handle": "Hatçe Teyze",
-      "followers": 6600,
-      "views": 2200000,
+      "followers": 8100,
+      "views": 2500000,
       "period": "28 gün",
-      "date": "2026-12-09",
+      "date": "2026-12-15",
       "auto": false,
       "window": 28
     },
     {
       "name": "YouTube",
       "handle": "@hatce.teyze.ai.01",
-      "followers": 2120,
-      "views": 1329852,
+      "followers": 2330,
+      "views": 1481718,
       "period": "28 gün",
-      "date": "2026-12-08",
+      "date": "2026-12-12",
       "auto": false,
       "window": 28
     },
     {
       "name": "TikTok",
       "handle": "@hatceteyze.ai",
-      "followers": 866,
-      "views": 2000000,
+      "followers": 1184,
+      "views": 1900000,
       "period": "28 gün",
-      "date": "2026-12-09",
+      "date": "2026-12-15",
       "auto": false,
       "window": 28
     }
@@ -237,23 +261,28 @@
   "top_videos": [
     {
       "title": "Ananızı arayın, o sizi bekliyo",
-      "views": 2384428,
-      "shares": 39979
+      "views": 2479530,
+      "shares": 41239
     },
     {
       "title": "Babaanne sesini heç çıkarmaz",
-      "views": 1257839,
-      "shares": 6828
+      "views": 1518466,
+      "shares": 8413
+    },
+    {
+      "title": "Komşunun ışığı yandı mı?",
+      "views": 1385434,
+      "shares": 18302
     },
     {
       "title": "Anneanneye niye iki kere ana derler?",
-      "views": 1195304,
-      "shares": 30142
+      "views": 1378745,
+      "shares": 34651
     },
     {
-      "title": "Gavgayı yastığa taşıma",
-      "views": 841322,
-      "shares": 5461
+      "title": "Miras bölünür, gardaş bölünmez",
+      "views": 1030008,
+      "shares": 9319
     }
   ]
 }
