@@ -1,15 +1,14 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-26",
   "source": "Metricool ve platform panoları",
   "account_start": "2026-11-05",
   "instagram": {
-    "followers": 30811,
-    "followers_date": "2026-12-13",
-    "views_30d": 11778542,
-    "shares_30d": 138682,
+    "followers": 38643,
+    "followers_date": "2026-12-24",
+    "views_30d": 11797715,
+    "shares_30d": 146418,
     "reels_30d": 30,
-    "median_reel_views": 180777,
-    "shares_per_1000": 12.8,
+    "shares_per_1000": 14.0,
     "growth": [
       [
         "2026-11-05",
@@ -150,9 +149,55 @@
       [
         "2026-12-13",
         30811
+      ],
+      [
+        "2026-12-14",
+        31270
+      ],
+      [
+        "2026-12-15",
+        31690
+      ],
+      [
+        "2026-12-16",
+        32684
+      ],
+      [
+        "2026-12-17",
+        34635
+      ],
+      [
+        "2026-12-18",
+        36257
+      ],
+      [
+        "2026-12-19",
+        36880
+      ],
+      [
+        "2026-12-20",
+        37326
+      ],
+      [
+        "2026-12-21",
+        37756
+      ],
+      [
+        "2026-12-22",
+        38077
+      ],
+      [
+        "2026-12-23",
+        38373
+      ],
+      [
+        "2026-12-24",
+        38643
       ]
     ],
-    "date": "2026-12-14"
+    "date": "2026-12-25",
+    "views_total": 20661451,
+    "shares_total": 289783
   },
   "audience": {
     "female_pct": 76.6,
@@ -220,40 +265,40 @@
     {
       "name": "Instagram",
       "handle": "@hatce.teyze.ai",
-      "followers": 30811,
-      "views": 11778542,
+      "followers": 38643,
+      "views": 11797715,
       "period": "30 gün",
-      "date": "2026-12-14",
+      "date": "2026-12-25",
       "auto": true,
       "window": 30
     },
     {
       "name": "Facebook",
       "handle": "Hatçe Teyze",
-      "followers": 8100,
-      "views": 2500000,
+      "followers": 12000,
+      "views": 4000000,
       "period": "28 gün",
-      "date": "2026-12-15",
+      "date": "2026-12-26",
       "auto": false,
       "window": 28
     },
     {
       "name": "YouTube",
       "handle": "@hatce.teyze.ai.01",
-      "followers": 2330,
-      "views": 1481718,
-      "period": "28 gün",
-      "date": "2026-12-12",
+      "followers": 3030,
+      "views": 2294274,
+      "period": "hesap açıldığından bu yana",
+      "date": "2026-12-25",
       "auto": false,
-      "window": 28
+      "window": 999
     },
     {
       "name": "TikTok",
       "handle": "@hatceteyze.ai",
-      "followers": 1184,
+      "followers": 1884,
       "views": 1900000,
       "period": "28 gün",
-      "date": "2026-12-15",
+      "date": "2026-12-26",
       "auto": false,
       "window": 28
     }
@@ -261,28 +306,28 @@
   "top_videos": [
     {
       "title": "Ananızı arayın, o sizi bekliyo",
-      "views": 2479530,
-      "shares": 41239
-    },
-    {
-      "title": "Babaanne sesini heç çıkarmaz",
-      "views": 1518466,
-      "shares": 8413
+      "views": 2520545,
+      "shares": 41671
     },
     {
       "title": "Komşunun ışığı yandı mı?",
-      "views": 1385434,
-      "shares": 18302
+      "views": 1820511,
+      "shares": 25342
+    },
+    {
+      "title": "Babaanne sesini heç çıkarmaz",
+      "views": 1603318,
+      "shares": 8870
+    },
+    {
+      "title": "Ana kokusu gız gardaşta galır",
+      "views": 1521888,
+      "shares": 45225
     },
     {
       "title": "Anneanneye niye iki kere ana derler?",
-      "views": 1378745,
-      "shares": 34651
-    },
-    {
-      "title": "Miras bölünür, gardaş bölünmez",
-      "views": 1030008,
-      "shares": 9319
+      "views": 1448864,
+      "shares": 36307
     }
   ]
 }
